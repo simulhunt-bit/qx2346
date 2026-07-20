@@ -1,0 +1,243 @@
+{
+  "seo": {
+    "siteUrl": "https://qartibe.space",
+    "title": "Qartibe | Digital Marketing Agency in Dhaka, Bangladesh",
+    "description": "Qartibe is a digital marketing agency in Dhaka, Bangladesh offering Meta Ads, SEO, website design, and social media marketing for small and growing businesses.",
+    "keywords": [
+      "digital marketing agency Bangladesh",
+      "digital marketing agency Dhaka",
+      "SEO agency Bangladesh",
+      "SEO company Dhaka",
+      "Meta ads agency Bangladesh",
+      "Facebook ads agency Dhaka",
+      "social media marketing Bangladesh",
+      "website design company Dhaka",
+      "website design Bangladesh",
+      "growth marketing agency Bangladesh",
+      "small business marketing Bangladesh",
+      "local SEO services Dhaka",
+      "affordable digital marketing agency Bangladesh"
+    ],
+    "ogImage": "/logo.png"
+  },
+  "hero": {
+    "eyebrow": "Digital Marketing Excellence",
+    "titleBefore": "Grow your business with marketing that",
+    "titleEmphasis": "compounds.",
+    "lead": "Meta Ads, SEO, websites, and social media, run as one connected growth engine, not six disconnected vendors.",
+    "statLabel": "AVG. LEAD GROWTH, 90 DAYS",
+    "statValue": "+142%"
+  },
+  "ticker": [
+    "+142% average lead growth",
+    "3.2x average ROAS",
+    "48-hour turnaround",
+    "50+ businesses scaled",
+    "Direct WhatsApp support"
+  ],
+  "about": {
+    "text": "We're a digital growth agency helping Bangladeshi businesses scale through powerful ads, SEO, stunning websites, and social media marketing. We focus on real results, the kind you can see in your lead numbers, not just your engagement rate.",
+    "stats": [
+      {
+        "value": "50+",
+        "label": "Businesses scaled"
+      },
+      {
+        "value": "3.2x",
+        "label": "Avg. ROAS"
+      },
+      {
+        "value": "48h",
+        "label": "Response time"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/embed/rUqdIZiit9s"
+  },
+  "startupOffer": {
+    "eyebrow": "For New Businesses",
+    "badge": "Limited Offer",
+    "title": "Free Landing Page + Facebook Page Setup for Startups",
+    "lead": "Just launching? We'll build your landing page and set up your Facebook Business Page at no cost, so you can start marketing from day one.",
+    "features": [
+      "Custom one-page landing site",
+      "Facebook Business Manager & Page setup",
+      "Basic mobile-friendly design"
+    ],
+    "ctaText": "Claim Free Setup",
+    "waText": "Hi! I'm a startup and I'd like to claim the free landing page + Facebook page setup."
+  },
+  "services": [
+    {
+      "num": "01",
+      "title": "Meta Ads",
+      "desc": "Increase leads & sales with targeted, tested Facebook and Instagram ad campaigns.",
+      "videoUrl": "",
+      "waText": "Hi! I'm interested in your Meta Ads service."
+    },
+    {
+      "num": "02",
+      "title": "SEO",
+      "desc": "Rank your business on Google with technical, on-page, and local SEO that compounds over time.",
+      "videoUrl": "",
+      "waText": "Hi! I'm interested in your SEO service."
+    },
+    {
+      "num": "03",
+      "title": "Social Media",
+      "desc": "Grow engagement and followers with a content calendar built around what your audience actually shares.",
+      "videoUrl": "",
+      "waText": "Hi! I'm interested in your Social Media service."
+    },
+    {
+      "num": "04",
+      "title": "Website Design",
+      "desc": "Modern, responsive websites built to convert visitors into leads, not just look good.",
+      "videoUrl": "",
+      "waText": "Hi! I'm interested in your Website Design service."
+    },
+    {
+      "num": "05",
+      "title": "Facebook Setup",
+      "desc": "Professional Business Manager and page setup, done right from day one.",
+      "videoUrl": "",
+      "waText": "Hi! I'm interested in your Facebook Setup service."
+    },
+    {
+      "num": "06",
+      "title": "Website Migration",
+      "desc": "Safe transfer of your existing site with zero data loss and minimal downtime.",
+      "videoUrl": "",
+      "waText": "Hi! I'm interested in your Website Migration service."
+    }
+  ],
+  "caseStudies": [
+    {
+      "tag": "Meta Ads",
+      "metric": "\u221261% CPL",
+      "title": "Dhaka skincare & beauty brand",
+      "desc": "Cut cost-per-lead by 61% in six weeks through audience testing and creative refresh.",
+      "slug": "dhaka-skincare-beauty-brand",
+      "body": "This Dhaka-based skincare and beauty brand came to us with high ad spend but weak returns. We rebuilt their Meta Ads account from the ground up: fresh audience testing, new creative angles, and a simplified funnel from ad click to checkout. Within six weeks, cost-per-lead dropped 61% while lead volume held steady, freeing up budget to scale further.",
+      "image": "/work/dhaka-skincare-beauty-brand.svg"
+    },
+    {
+      "tag": "SEO",
+      "metric": "#1 ranking",
+      "title": "Local restaurant chain",
+      "desc": "Reached #1 on Google for their top local search terms within three months.",
+      "slug": "local-restaurant-chain",
+      "body": "This local restaurant chain had strong food and loyal regulars, but almost no presence on Google Search. We ran a full local SEO overhaul: Google Business Profile optimization, on-page fixes across their menu and location pages, and a local link-building push. Within three months they held the #1 spot for their top local search terms.",
+      "image": "/work/local-restaurant-chain.svg"
+    },
+    {
+      "tag": "Social Media",
+      "metric": "2K \u2192 28K",
+      "title": "Fashion e-commerce store",
+      "desc": "Grew Instagram following 14x with a consistent content and engagement strategy.",
+      "slug": "fashion-e-commerce-store",
+      "body": "This fashion e-commerce store had a small but engaged following and wanted real growth. We built a consistent content calendar around what their audience actually shared and engaged with, paired with a lightweight paid boost strategy. Their Instagram following grew from 2K to 28K, a 14x increase, alongside a measurable lift in site traffic from social.",
+      "image": "/work/fashion-e-commerce-store.svg"
+    }
+  ],
+  "reviews": {
+    "score": "4.8 / 5",
+    "count": "120 reviews",
+    "testimonials": [
+      {
+        "quote": "Our lead volume more than doubled in the first month. The team actually explains what they're doing, not just sending reports.",
+        "name": "Rima A.",
+        "role": "Skincare Brand Owner"
+      },
+      {
+        "quote": "We finally show up on Google when people search for us locally. Bookings picked up within the second month.",
+        "name": "Tanvir H.",
+        "role": "Restaurant Owner"
+      },
+      {
+        "quote": "Fast, responsive, and honest about what's working and what isn't. That honesty is rare in this industry.",
+        "name": "Nusrat J.",
+        "role": "Fashion Store Founder"
+      }
+    ]
+  },
+  "pricing": [
+    {
+      "name": "Starter",
+      "price": "\u09f38,000",
+      "period": "/mo",
+      "featured": false,
+      "features": [
+        "SEO audit & fixes",
+        "1 ad platform managed",
+        "Monthly report",
+        "WhatsApp support"
+      ]
+    },
+    {
+      "name": "Growth",
+      "price": "\u09f318,000",
+      "period": "/mo",
+      "featured": true,
+      "features": [
+        "Meta Ads + SEO + social",
+        "Content calendar",
+        "Bi-weekly reports",
+        "Priority WhatsApp support"
+      ]
+    },
+    {
+      "name": "Premium",
+      "price": "\u09f335,000",
+      "period": "/mo",
+      "featured": false,
+      "features": [
+        "Full marketing suite",
+        "Website design & migration",
+        "Dedicated account manager",
+        "Weekly reports"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long does SEO take to show results?",
+      "a": "Most clients see meaningful ranking movement within 6\u201310 weeks, with compounding gains after month three as content and backlinks build up."
+    },
+    {
+      "q": "Do you require long-term contracts?",
+      "a": "No. We work month-to-month by default. Longer commitments are optional and come with a discounted rate."
+    },
+    {
+      "q": "What's included in the price?",
+      "a": "Strategy, execution, and reporting for the services in your plan. Ad spend itself is billed separately, directly to the platform."
+    },
+    {
+      "q": "Can I upgrade or downgrade my plan?",
+      "a": "Yes, anytime. Changes take effect from your next billing cycle."
+    },
+    {
+      "q": "How do you report results?",
+      "a": "You'll get a plain-language report on the schedule for your plan, plus direct WhatsApp access to ask questions anytime."
+    }
+  ],
+  "team": [
+    {
+      "role": "Founder & Growth Strategist",
+      "name": "MD SIMUL HAQUE"
+    },
+    {
+      "role": "Paid Ads Specialist",
+      "name": "Hallway Cooper"
+    },
+    {
+      "role": "Content & SEO Lead",
+      "name": "Mohammad Malik Sheikh"
+    }
+  ],
+  "contact": {
+    "whatsappDisplay": "+880 1857 044379",
+    "whatsappLink": "https://wa.me/8801857044379",
+    "email": "qartibe.space@gmail.com",
+    "location": "Dhaka, Bangladesh"
+  }
+}
